@@ -1,0 +1,6 @@
+comparison,delta_auc,z,p,sig,interpretation
+M2 vs M1,0.004,0.636,0.5248,ns,Linguistic adds over control?
+M4 vs M1,0.0215,2.46,0.0139,*,Full model beats control?
+M4 vs M2,0.0174,2.75,0.006,*,Author adds over linguistic?
+M5 vs M1,0.023,3.237,0.0012,*,Author+control beats timing?
+M4 vs M5,-0.0015,-0.3,0.7644,ns,Full vs author+control?

@@ -1,0 +1,29 @@
+# Environment
+.env
+*.env
+
+# Data — raw files too large
+data/comments_*_raw.csv
+data/geopolitics/comments_*_raw.csv
+data/*_stance*.csv
+data/geopolitics/*_stance*.csv
+data/*_cache*.json
+data/geopolitics/*_cache*.json
+data/*checkpoint*.json
+data/geopolitics/*checkpoint*.json
+
+# Annotations — personal
+data/manual_annotation*.xlsx
+data/geopolitics/manual_annotation*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

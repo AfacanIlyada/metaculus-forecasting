@@ -1,0 +1,6 @@
+model,n_features,auc,ci_low,ci_high
+M1: Control only,1,0.5866,0.5525,0.6154
+M2: Linguistic + control,14,0.5906,0.5556,0.6196
+M3: Linguistic + Case2 + control,16,0.5916,0.5568,0.6208
+M4: Full model,18,0.608,0.5748,0.6362
+M5: Author + control,3,0.6095,0.5754,0.6394
